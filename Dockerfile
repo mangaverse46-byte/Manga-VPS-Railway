@@ -18,7 +18,6 @@ RUN mkdir -p /data /app/bots /run/sshd \
 COPY start.sh /usr/local/bin/start-container
 RUN chmod +x /usr/local/bin/start-container
 
-VOLUME ["/data"]
 ENV HOME=/root
 EXPOSE 2222
 ENTRYPOINT ["/usr/bin/tini", "--"]
