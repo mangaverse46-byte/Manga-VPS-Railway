@@ -3,7 +3,7 @@ set -Eeuo pipefail
 
 : "${SSH_USER:?Set SSH_USER in Railway Variables}"
 : "${SSH_PASSWORD:?Set SSH_PASSWORD in Railway Variables}"
-SSH_PORT="${SSH_PORT:-2222}"
+SSH_PORT="${SSH_PORT:-22}"
 
 if [[ ! "$SSH_USER" =~ ^[a-z_][a-z0-9_-]*$ ]]; then
   echo "SSH_USER must start with a lowercase letter or underscore and contain only lowercase letters, digits, _ or -." >&2
