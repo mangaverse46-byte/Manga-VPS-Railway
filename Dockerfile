@@ -3,7 +3,7 @@ FROM debian:bookworm-slim
 ENV DEBIAN_FRONTEND=noninteractive \
     PYTHONUNBUFFERED=1 \
     PIP_DISABLE_PIP_VERSION_CHECK=1 \
-    SSH_PORT=2222
+    SSH_PORT=22
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
     bash ca-certificates curl wget git nano vim-tiny tmux htop procps sudo \
@@ -19,6 +19,6 @@ COPY start.sh /usr/local/bin/start-container
 RUN chmod +x /usr/local/bin/start-container
 
 ENV HOME=/root
-EXPOSE 2222
+EXPOSE 22
 ENTRYPOINT ["/usr/bin/tini", "--"]
 CMD ["/usr/local/bin/start-container"]
