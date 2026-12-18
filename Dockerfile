@@ -6,7 +6,7 @@ ENV DEBIAN_FRONTEND=noninteractive \
     SSH_PORT=22
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
-    bash ca-certificates curl wget git nano vim-tiny tmux htop procps sudo \
+    bash ca-certificates curl wget aria2 git nano vim-tiny tmux htop procps sudo \
     python3 python3-pip python3-venv python3-dev build-essential \
     ffmpeg unzip zip jq tini tzdata openssh-server \
     && apt-get clean && rm -rf /var/lib/apt/lists/*
