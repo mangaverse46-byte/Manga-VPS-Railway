@@ -1,0 +1,5 @@
+# Common Telegram bot libraries (install only what your bot needs)
+aiogram>=3.7
+aiohttp
+telethon
+python-dotenv
